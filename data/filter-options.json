@@ -97,18 +97,18 @@
     ],
     "withCounts": [
       "Animation (4326)",
-      "Comedy (2760)",
-      "Action (2045)",
+      "Comedy (2762)",
+      "Action (2055)",
       "Drama (1633)",
-      "Adventure (1597)",
-      "Fantasy (1209)",
+      "Adventure (1605)",
+      "Fantasy (1216)",
       "Sci-Fi (1088)",
       "Sci-Fi & Fantasy (949)",
       "Romance (919)",
       "Action & Adventure (800)",
       "School (651)",
       "Slice of Life (593)",
-      "Supernatural (546)",
+      "Supernatural (548)",
       "Mecha (482)",
       "Mystery (424)",
       "Kids (420)",
@@ -566,7 +566,7 @@
     ],
     "withCounts": [
       "2026 - Winter (69)",
-      "2026 - Fall (94)",
+      "2026 - Fall (104)",
       "2026 - Summer (86)",
       "2026 - Spring (5)",
       "2025 - Winter (52)",
@@ -828,20 +828,20 @@
     "withCounts": [
       "Monday (9)",
       "Tuesday (12)",
-      "Wednesday (8)",
+      "Wednesday (9)",
       "Thursday (9)",
-      "Friday (16)",
+      "Friday (17)",
       "Saturday (24)",
       "Sunday (22)"
     ]
   },
   "stats": {
-    "totalAnime": 7774,
-    "totalSeries": 6130,
+    "totalAnime": 7784,
+    "totalSeries": 6140,
     "totalMovies": 1644,
     "genreCount": 93,
     "movieGenreCount": 58,
     "seasonCount": 248,
-    "ongoingCount": 100
+    "ongoingCount": 102
   }
 }
