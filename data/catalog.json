@@ -283803,7 +283803,7 @@
       "description": "The seventh story arc of the long-running JoJo's Bizarre Adventure series.\n\nIt’s 1890, in America, the Steel Ball Run — the first horse racing championship across the North American continent — was about to begin. Spanning around 4,000 miles, the race offered 50 million dollars as the winning prize.\n\nJohnny Joestar, once hailed as a genius jockey, is now paralysed and lost in despair.\n\nHe finds hope in the mysterious phenomena caused by Gyro Zeppeli, an outlaw aiming to win the race, and determines to participate in the Steel Ball Run Race.\n\nEach having their own goal in mind, the two form an alliance and set foot upon the gruelling adventure and race.\n\n(Source: STEEL BALL RUN: JoJo no Kimyou na Bouken Site)\n\nNote: The first episode aired with a runtime of 47 minutes.",
       "year": 2026,
       "season": "winter",
-      "status": "ONGOING",
+      "status": "FINISHED",
       "rating": null,
       "poster": "https://media.kitsu.app/anime/49847/poster_image/large-f9a0fe19d2d2647e295046f779bc2e97.jpeg",
       "background": "https://media.kitsu.app/anime/49847/cover_image/large-64da0803a94c466f171577580e1acf2d.jpeg",
@@ -379452,7 +379452,7 @@
       ],
       "_matchSource": "imdb_exact",
       "countryOfOrigin": "JP",
-      "broadcastDay": "Monday"
+      "broadcastDay": "Thursday"
     },
     {
       "id": "tt12885386",
@@ -389157,7 +389157,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "episodeCount": null,
+      "episodeCount": 12,
       "runtime": null,
       "ageRating": null,
       "subtype": "TV",
@@ -389167,7 +389167,8 @@
         "帰還者の魔法は特別です 第2期"
       ],
       "broadcastDay": "Wednesday",
-      "countryOfOrigin": "JP"
+      "countryOfOrigin": "JP",
+      "episodes": 12
     },
     {
       "id": "mal-58518",
@@ -391210,7 +391211,7 @@
         "Comedy",
         "Romance"
       ],
-      "episodeCount": null,
+      "episodeCount": 12,
       "runtime": null,
       "ageRating": null,
       "subtype": "TV",
@@ -391220,7 +391221,8 @@
         "らんま1/2 (2024) 第3期"
       ],
       "broadcastDay": "Saturday",
-      "countryOfOrigin": "JP"
+      "countryOfOrigin": "JP",
+      "episodes": 12
     },
     {
       "id": "mal-64084",
@@ -392363,6 +392365,219 @@
       ],
       "broadcastDay": null,
       "countryOfOrigin": "CN"
+    },
+    {
+      "id": "mal-65615",
+      "imdb_id": null,
+      "kitsu_id": null,
+      "mal_id": 65615,
+      "anilist_id": 177636,
+      "anidb_id": null,
+      "type": "series",
+      "name": "NINJA SKOOLER Pilot Film",
+      "slug": "ninja-skooler-pilot-film",
+      "description": "Rappa is an orphan who idolizes fictional ninja.\n\n\n\nOne snowy night, he falls from a rooftop and is saved by a real ninja named Okachimachi and his master. Rappa turns up at their door asking to become an apprentice, and the three begin living together as a family.\n\n\n\n\n\nYears later, Rappa throws himself into training to become a ninja who can protect the town.The children who look up to him gather at the master’s traditional Japanese candy shop, a place where he can laugh with family and friends. \n\n\n\nRappa thinks these days will last forever, but he sees Okachimachi tending to their retired master and catches a glimpse of the pain the master has kept hidden…\n\n\n\n\n\n (Source: BLUE RIGHTS)\n\n\n\n\n Note: From a report via Anime News Network, this anime was initially announced by the studio Kinema Citrus and revealed at Anime Central 2024's \"Kinema Citrus Sweet 16: My Happy Marriage and What's New\" panel. \n\n",
+      "year": 2026,
+      "season": "FALL",
+      "status": "FINISHED",
+      "rating": 6.3,
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177636-LJbTfxq1NBAz.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177636-LJbTfxq1NBAz.jpg",
+      "logo": null,
+      "cast": [],
+      "genres": [
+        "Action",
+        "Slice of Life"
+      ],
+      "episodeCount": 1,
+      "runtime": "9 min",
+      "ageRating": null,
+      "subtype": "ONA",
+      "popularity": 1324,
+      "synonyms": [
+        "NINJA SKOOLER Pilot Film",
+        "ニンジャ スクーラー パイロットフィルム"
+      ],
+      "broadcastDay": null,
+      "countryOfOrigin": "JP"
+    },
+    {
+      "id": "mal-62717",
+      "imdb_id": null,
+      "kitsu_id": null,
+      "mal_id": 62717,
+      "anilist_id": 206215,
+      "anidb_id": null,
+      "type": "series",
+      "name": "Wu Dong Qiankun 7",
+      "slug": "wu-dong-qiankun-7",
+      "description": "The seventh season of Wu Dong Qiankun.",
+      "year": 2026,
+      "season": "FALL",
+      "status": "ONGOING",
+      "rating": null,
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206215-bmriRWFtSSo0.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206215-bmriRWFtSSo0.jpg",
+      "logo": null,
+      "cast": [],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "episodeCount": 24,
+      "runtime": null,
+      "ageRating": null,
+      "subtype": "ONA",
+      "popularity": 331,
+      "synonyms": [
+        "Wu Dong Qiankun 7",
+        "武动乾坤 第7季"
+      ],
+      "broadcastDay": "Sunday",
+      "countryOfOrigin": "CN"
+    },
+    {
+      "id": "mal-65072",
+      "imdb_id": null,
+      "kitsu_id": null,
+      "mal_id": 65072,
+      "anilist_id": 206244,
+      "anidb_id": null,
+      "type": "series",
+      "name": "Luo Xiaohei Zhan Ji: Xue Qian Pian",
+      "slug": "luo-xiaohei-zhan-ji-xue-qian-pian",
+      "description": "The third season of Luo Xiaohei Zhan Ji.\n\n\n\nNote:\n \n- Episodes 41-46.\n\n- The fourth episode aired with a runtime of ~27 minutes as opposed to the standard 12 minute long episode.",
+      "year": 2026,
+      "season": "FALL",
+      "status": "FINISHED",
+      "rating": null,
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206244-ke6bcfsL40qY.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206244-ke6bcfsL40qY.jpg",
+      "logo": null,
+      "cast": [],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Supernatural"
+      ],
+      "episodeCount": 6,
+      "runtime": "12 min",
+      "ageRating": null,
+      "subtype": "ONA",
+      "popularity": 263,
+      "synonyms": [
+        "Luo Xiaohei Zhan Ji: Xue Qian Pian",
+        "罗小黑战记 学前篇"
+      ],
+      "broadcastDay": null,
+      "countryOfOrigin": "CN"
+    },
+    {
+      "id": "al-215298",
+      "imdb_id": null,
+      "kitsu_id": null,
+      "mal_id": null,
+      "anilist_id": 215298,
+      "anidb_id": null,
+      "type": "series",
+      "name": "Allure of the Warring Goddess",
+      "slug": "allure-of-the-warring-goddess",
+      "description": "Qin Aofeng, a modern mercenary, crosses into a fantasy realm ruled by magical beasts. Living as a man, she sheds the title of \"Good-for-nothing Seventh Young Master\" and rises as a once-in-a-generation talent. Her quest carries her across the Radiance Continent, the Northern Exile Land, and the Continent of the Gods in search of her family and a challenge to the divine order.\n\n\n\n(Source: WeTV)",
+      "year": 2026,
+      "season": "FALL",
+      "status": "ONGOING",
+      "rating": null,
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215298-dmnWcWdSH1B5.png",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215298-dmnWcWdSH1B5.png",
+      "logo": null,
+      "cast": [],
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "episodeCount": null,
+      "runtime": null,
+      "ageRating": null,
+      "subtype": "ONA",
+      "popularity": 88,
+      "synonyms": [
+        "Aofeng",
+        "傲风"
+      ],
+      "broadcastDay": null,
+      "countryOfOrigin": "CN"
+    },
+    {
+      "id": "mal-65170",
+      "imdb_id": null,
+      "kitsu_id": null,
+      "mal_id": 65170,
+      "anilist_id": 218039,
+      "anidb_id": null,
+      "type": "series",
+      "name": "DemVAMPS",
+      "slug": "demvamps",
+      "description": "Lavinia, a mysterious vampire girl,\n\nand You, a boy destined to serve her.\n\n\n\nVampires who have lived within the human world are gathering in Tokyo, drawn by a struggle surrounding a throne that has lost its master.\n\n\n\nWill Lavinia be the one to rule this world?\n\n\n\nOr will it be someone else...?\n\n\n\n(Source: Official Website, translated)",
+      "year": 2026,
+      "season": "FALL",
+      "status": "UPCOMING",
+      "rating": null,
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218039-7bOS2WhKremm.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218039-7bOS2WhKremm.jpg",
+      "logo": null,
+      "cast": [],
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "episodeCount": null,
+      "runtime": null,
+      "ageRating": null,
+      "subtype": "ONA",
+      "popularity": 7289,
+      "synonyms": [
+        "DemVAMPS",
+        "デヴァンプス"
+      ],
+      "broadcastDay": null,
+      "countryOfOrigin": "JP"
+    },
+    {
+      "id": "al-220663",
+      "imdb_id": null,
+      "kitsu_id": null,
+      "mal_id": null,
+      "anilist_id": 220663,
+      "anidb_id": null,
+      "type": "series",
+      "name": "The Chatty Jewel and the Phantom Thieves (PILOT)",
+      "slug": "the-chatty-jewel-and-the-phantom-thieves-pilot",
+      "description": "One shot, one kill! Come enjoy some art that dazzles even after dark.\n\n\n\nFukashi, the 48th of Japan's 47 prefectures.\n\nSumi, a guard at the Zalkey Museum, has just been handed a new assignment: the Mirror of Daybreak, a mysterious jewel said to draw a great many guests to whoever owns it.\n\n\n\nBut the guests who show up that night are not the kind anyone invited.\n\n\n\nCan Sumi make it to morning in one piece? And what does the Mirror of Daybreak really bring?\n\nThe deadliest exhibition of the year opens tonight.\n\n\n(Source: YouTube Description)",
+      "year": 2026,
+      "season": "FALL",
+      "status": "FINISHED",
+      "rating": null,
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220663-bpgqGxu30wFb.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220663-bpgqGxu30wFb.jpg",
+      "logo": null,
+      "cast": [],
+      "genres": [
+        "Action",
+        "Mystery"
+      ],
+      "episodeCount": 1,
+      "runtime": "6 min",
+      "ageRating": null,
+      "subtype": "ONA",
+      "popularity": 11,
+      "synonyms": [
+        "Oshaberi Jewelry to Kaitou no Mure (Pilot)",
+        "おしゃべりジュエリーと怪盗の群れ パイロット版"
+      ],
+      "broadcastDay": null,
+      "countryOfOrigin": "JP"
     }
   ],
   "totalCount": 7608
