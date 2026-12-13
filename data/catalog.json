@@ -338840,7 +338840,7 @@
         "Action & Adventure",
         "Drama"
       ],
-      "episodeCount": 182,
+      "episodeCount": 202,
       "runtime": "20 min",
       "ageRating": "PG",
       "subtype": "ONA",
@@ -338874,7 +338874,7 @@
       "_matchSource": "imdb_exact",
       "countryOfOrigin": "CN",
       "broadcastDay": "Saturday",
-      "episodes": 182
+      "episodes": 202
     },
     {
       "id": "tt0422864",
@@ -389083,7 +389083,7 @@
         "Mahou Shoujo",
         "Thriller"
       ],
-      "episodeCount": null,
+      "episodeCount": 12,
       "runtime": null,
       "ageRating": null,
       "subtype": "TV",
@@ -389093,7 +389093,8 @@
         "魔法少女育成計画 restart"
       ],
       "broadcastDay": "Monday",
-      "countryOfOrigin": "JP"
+      "countryOfOrigin": "JP",
+      "episodes": 12
     },
     {
       "id": "mal-56733",
@@ -390416,7 +390417,7 @@
       "description": "The second season of Yasei no Last Boss ga Arawareta!",
       "year": 2026,
       "season": "FALL",
-      "status": "ONGOING",
+      "status": "FINISHED",
       "rating": 7.1,
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204389-jCoFCeTthDMy.jpg",
       "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204389-jCoFCeTthDMy.jpg",
@@ -391106,7 +391107,7 @@
         "Action",
         "Mecha"
       ],
-      "episodeCount": null,
+      "episodeCount": 12,
       "runtime": null,
       "ageRating": null,
       "subtype": "TV",
@@ -391116,7 +391117,8 @@
         "バーテックスフォース"
       ],
       "broadcastDay": "Saturday",
-      "countryOfOrigin": "JP"
+      "countryOfOrigin": "JP",
+      "episodes": 12
     },
     {
       "id": "mal-63772",
@@ -392522,7 +392524,7 @@
       "description": "Lavinia, a mysterious vampire girl,\n\nand You, a boy destined to serve her.\n\n\n\nVampires who have lived within the human world are gathering in Tokyo, drawn by a struggle surrounding a throne that has lost its master.\n\n\n\nWill Lavinia be the one to rule this world?\n\n\n\nOr will it be someone else...?\n\n\n\n(Source: Official Website, translated)",
       "year": 2026,
       "season": "FALL",
-      "status": "UPCOMING",
+      "status": "ONGOING",
       "rating": null,
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218039-7bOS2WhKremm.jpg",
       "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218039-7bOS2WhKremm.jpg",
@@ -392572,6 +392574,41 @@
       "ageRating": null,
       "subtype": "ONA",
       "popularity": 11,
+      "synonyms": [
+        "Oshaberi Jewelry to Kaitou no Mure (Pilot)",
+        "おしゃべりジュエリーと怪盗の群れ パイロット版"
+      ],
+      "broadcastDay": null,
+      "countryOfOrigin": "JP"
+    },
+    {
+      "id": "mal-65651",
+      "imdb_id": null,
+      "kitsu_id": null,
+      "mal_id": 65651,
+      "anilist_id": 220663,
+      "anidb_id": null,
+      "type": "series",
+      "name": "The Chatty Jewel and the Phantom Thieves (PILOT)",
+      "slug": "the-chatty-jewel-and-the-phantom-thieves-pilot",
+      "description": "One shot, one kill! Come enjoy some art that dazzles even after dark.\n\n\n\nFukashi, the 48th of Japan's 47 prefectures.\n\nSumi, a guard at the Zalkey Museum, has just been handed a new assignment: the Mirror of Daybreak, a mysterious jewel said to draw a great many guests to whoever owns it.\n\n\n\nBut the guests who show up that night are not the kind anyone invited.\n\n\n\nCan Sumi make it to morning in one piece? And what does the Mirror of Daybreak really bring?\n\nThe deadliest exhibition of the year opens tonight.\n\n\n(Source: YouTube Description)",
+      "year": 2026,
+      "season": "FALL",
+      "status": "FINISHED",
+      "rating": null,
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220663-bpgqGxu30wFb.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220663-bpgqGxu30wFb.jpg",
+      "logo": null,
+      "cast": [],
+      "genres": [
+        "Action",
+        "Mystery"
+      ],
+      "episodeCount": 1,
+      "runtime": "6 min",
+      "ageRating": null,
+      "subtype": "ONA",
+      "popularity": 103,
       "synonyms": [
         "Oshaberi Jewelry to Kaitou no Mure (Pilot)",
         "おしゃべりジュエリーと怪盗の群れ パイロット版"

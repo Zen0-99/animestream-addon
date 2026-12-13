@@ -98,7 +98,7 @@
     "withCounts": [
       "Animation (4326)",
       "Comedy (2763)",
-      "Action (2061)",
+      "Action (2062)",
       "Drama (1633)",
       "Adventure (1607)",
       "Fantasy (1218)",
@@ -110,7 +110,7 @@
       "Slice of Life (594)",
       "Supernatural (550)",
       "Mecha (482)",
-      "Mystery (425)",
+      "Mystery (426)",
       "Kids (420)",
       "Magic (410)",
       "Ecchi (379)",
@@ -566,7 +566,7 @@
     ],
     "withCounts": [
       "2026 - Winter (69)",
-      "2026 - Fall (110)",
+      "2026 - Fall (111)",
       "2026 - Summer (86)",
       "2026 - Spring (5)",
       "2025 - Winter (52)",
@@ -831,17 +831,17 @@
       "Wednesday (9)",
       "Thursday (10)",
       "Friday (16)",
-      "Saturday (24)",
+      "Saturday (23)",
       "Sunday (23)"
     ]
   },
   "stats": {
-    "totalAnime": 7790,
-    "totalSeries": 6146,
+    "totalAnime": 7791,
+    "totalSeries": 6147,
     "totalMovies": 1644,
     "genreCount": 93,
     "movieGenreCount": 58,
     "seasonCount": 248,
-    "ongoingCount": 102
+    "ongoingCount": 101
   }
 }
