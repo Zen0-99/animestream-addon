@@ -826,13 +826,13 @@
       "Sunday"
     ],
     "withCounts": [
-      "Monday (8)",
-      "Tuesday (11)",
-      "Wednesday (8)",
-      "Thursday (9)",
-      "Friday (13)",
-      "Saturday (17)",
-      "Sunday (21)"
+      "Monday (4)",
+      "Tuesday (6)",
+      "Wednesday (3)",
+      "Thursday (4)",
+      "Friday (9)",
+      "Saturday (12)",
+      "Sunday (16)"
     ]
   },
   "stats": {
@@ -842,6 +842,6 @@
     "genreCount": 93,
     "movieGenreCount": 58,
     "seasonCount": 248,
-    "ongoingCount": 87
+    "ongoingCount": 54
   }
 }
